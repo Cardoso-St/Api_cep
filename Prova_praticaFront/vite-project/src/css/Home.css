@@ -1,0 +1,128 @@
+/* Container principal ocupa toda a tela e centraliza conteúdo */
+.Body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;       /* centraliza horizontalmente */
+    justify-content: center;   /* centraliza verticalmente */
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+    gap: 1.5rem;
+    box-sizing: border-box;
+    transition: background-color 0.5s ease, color 0.5s ease;
+    overflow-y: auto; /* scroll se necessário */
+  }
+  
+  /* Tema escuro */
+  .Body.dark {
+    background: linear-gradient(to bottom right, #0f172a, #1e293b);
+    color: #f1f5f9;
+  }
+  
+  /* Tema claro */
+  .Body.light {
+    background-color: #f9fafb;
+    color: #1e293b;
+  }
+  
+  /* Seções de conteúdo — comum para ambos temas */
+  .ContainerApresentacao,
+  .ContainerDescricao {
+    border-radius: 16px;
+    padding: 2rem;
+    max-width: 800px;
+    width: 100%;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: background-color 0.5s ease, color 0.5s ease;
+    box-sizing: border-box;
+  }
+  
+  /* Estilo tema escuro para seções */
+  .Body.dark .ContainerApresentacao,
+  .Body.dark .ContainerDescricao {
+    background-color: #0f172a;
+    border: 1px solid #1e293b;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    color: #e2e8f0;
+  }
+  
+  /* Estilo tema claro para seções */
+  .Body.light .ContainerApresentacao,
+  .Body.light .ContainerDescricao {
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    color: #1e293b;
+  }
+  
+  /* Títulos nos temas */
+  .Body.dark .TituloContainerApresentacao,
+  .Body.dark .TituloContainerDescricao {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 1rem;
+  }
+  
+  .Body.light .TituloContainerApresentacao,
+  .Body.light .TituloContainerDescricao {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 1rem;
+  }
+  
+  /* Textos nos temas */
+  .Body.dark .textoContainerApresentacao,
+  .Body.dark .TextoContainerDescricao {
+    font-size: 1.1rem;
+    color: #e2e8f0;
+    line-height: 1.6;
+  }
+  
+  .Body.light .textoContainerApresentacao,
+  .Body.light .TextoContainerDescricao {
+    font-size: 1.1rem;
+    color: #475569;
+    line-height: 1.6;
+  }
+  
+  /* Botão comum (estilização base) */
+  button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 1rem;
+    box-sizing: border-box;
+  }
+  
+  /* Botão tema escuro */
+  .Body.dark button {
+    background-color: #1e40af;
+    color: white;
+    box-shadow: 0 4px 8px rgba(30, 64, 175, 0.5);
+  }
+  
+  .Body.dark button:hover {
+    background-color: #1e3a8a;
+    transform: scale(1.05);
+  }
+  
+  /* Botão tema claro */
+  .Body.light button {
+    background-color: #2563eb;
+    color: white;
+    box-shadow: 0 4px 8px rgba(37, 99, 235, 0.5);
+  }
+  
+  .Body.light button:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+  }
+  
